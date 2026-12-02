@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Abdulrahman Mohamed - Youth Leader, Sports Science Student, Technology & AI Enthusiast at Fayoum University.">
+  <title>Abdulrahman Mohamed | Personal Portfolio</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230b1530'/><text x='50' y='64' font-size='42' text-anchor='middle' fill='%23f2b632' font-family='Arial' font-weight='bold'>AM</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#home" class="skip-link">Skip to content</a>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand">
+        <span class="brand-mark">AM</span>
+        <span class="brand-text">
+          <strong data-i18n="brand_name"></strong>
+          <small data-i18n="brand_sub"></small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#about" data-i18n="nav_about"></a>
+        <a href="#education" data-i18n="nav_education"></a>
+        <a href="#experience" data-i18n="nav_experience"></a>
+        <a href="#leadership" data-i18n="nav_leadership"></a>
+        <a href="#sports" data-i18n="nav_sports"></a>
+        <a href="#projects" data-i18n="nav_projects"></a>
+        <a href="#community" data-i18n="nav_community"></a>
+        <a href="#tech" data-i18n="nav_tech"></a>
+        <a href="#media" data-i18n="nav_media"></a>
+        <a href="#skills" data-i18n="nav_skills"></a>
+        <a href="#contact" data-i18n="nav_contact"></a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle dark and light mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <button class="lang-btn" id="langToggle">العربية</button>
+        <a href="assets/cv.pdf" download class="btn btn-gold btn-sm nav-cv" data-i18n="nav_cv"></a>
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <span class="badge" data-i18n="hero_badge"></span>
+          <h1 class="hero-name">
+            <span data-i18n="hero_first"></span>
+            <span class="accent" data-i18n="hero_last"></span>
+          </h1>
+          <p class="hero-role" data-i18n="hero_role"></p>
+          <div class="principle">
+            <span class="principle-label" data-i18n="principle_label"></span>
+            <q class="principle-quote" data-i18n="principle"></q>
+            <em class="tagline" data-i18n="tagline"></em>
+          </div>
+          <div class="hero-cta">
+            <a class="btn btn-gold" href="assets/cv.pdf" download data-i18n="btn_cv"></a>
+            <a class="btn btn-outline" href="#contact" data-i18n="btn_contact"></a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="portrait-frame">
+            <span class="portrait-initials">AM</span>
+            <img src="assets/images/portrait.png" alt="Abdulrahman Mohamed" onerror="this.remove()">
+          </div>
+          <div class="float-card fc-top">
+            <strong data-i18n="float1_t"></strong>
+            <span data-i18n="float1_s"></span>
+          </div>
+          <div class="float-card fc-bottom">
+            <strong data-i18n="float2_t"></strong>
+            <span data-i18n="float2_s"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <nav class="quick-links" aria-label="Quick links">
+          <a href="#about">01. <span data-i18n="nav_about"></span></a>
+          <a href="#education">02. <span data-i18n="nav_education"></span></a>
+          <a href="#experience">03. <span data-i18n="nav_experience"></span></a>
+          <a href="#leadership">04. <span data-i18n="nav_leadership"></span></a>
+          <a href="#sports">05. <span data-i18n="nav_sports"></span></a>
+          <a href="#projects">06. <span data-i18n="nav_projects"></span></a>
+          <a href="#community">07. <span data-i18n="nav_community"></span></a>
+          <a href="#tech">08. <span data-i18n="nav_tech"></span></a>
+          <a href="#media">09. <span data-i18n="nav_media"></span></a>
+          <a href="#skills">10. <span data-i18n="nav_skills"></span></a>
+          <a href="#contact">11. <span data-i18n="nav_contact"></span></a>
+        </nav>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="about_eyebrow"></span>
+          <h2 data-i18n="about_title"></h2>
+        </div>
+        <div class="about-grid">
+          <div class="reveal">
+            <p class="lead" data-i18n="about_text"></p>
+            <blockquote class="vision">
+              <span class="vision-label" data-i18n="vision_label"></span>
+              <p data-i18n="vision_text"></p>
+            </blockquote>
+            <h4 class="sub-label" data-i18n="interests_label"></h4>
+            <div class="chips" id="interests"></div>
+          </div>
+          <div class="values-grid" id="values"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="edu_eyebrow"></span>
+          <h2 data-i18n="edu_title"></h2>
+        </div>
+        <div class="timeline" id="education-list"></div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="exp_eyebrow"></span>
+          <h2 data-i18n="exp_title"></h2>
+        </div>
+        <div class="cards-2" id="experience-list"></div>
+      </div>
+    </section>
+
+    <!-- LEADERSHIP -->
+    <section id="leadership" class="section alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="lead_eyebrow"></span>
+          <h2 data-i18n="lead_title"></h2>
+        </div>
+        <div class="cards-4" id="leadership-list"></div>
+      </div>
+    </section>
+
+    <!-- SPORTS -->
+    <section id="sports" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="sport_eyebrow"></span>
+          <h2 data-i18n="sport_title"></h2>
+        </div>
+        <div class="cards-3" id="sports-list"></div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section dark">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="proj_eyebrow"></span>
+          <h2 data-i18n="proj_title"></h2>
+        </div>
+        <div class="cards-3" id="projects-list"></div>
+      </div>
+    </section>
+
+    <!-- COMMUNITY -->
+    <section id="community" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="comm_eyebrow"></span>
+          <h2 data-i18n="comm_title"></h2>
+        </div>
+        <div class="cards-5" id="community-list"></div>
+        <div class="metrics reveal">
+          <div class="metrics-head">
+            <div>
+              <h3 data-i18n="metrics_title"></h3>
+              <p data-i18n="metrics_note"></p>
+            </div>
+          </div>
+          <div class="metrics-grid" id="metrics"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECH & AI -->
+    <section id="tech" class="section dark">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="tech_eyebrow"></span>
+          <h2 data-i18n="tech_title"></h2>
+        </div>
+        <div class="tech-grid">
+          <div class="panel reveal" id="tech-list"></div>
+          <div class="panel spotlight reveal">
+            <span class="principle-label" data-i18n="spot_label"></span>
+            <h3 data-i18n="spot_title"></h3>
+            <p data-i18n="spot_text"></p>
+            <ul class="spec-list" id="spec-list"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MEDIA -->
+    <section id="media" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="media_eyebrow"></span>
+          <h2 data-i18n="media_title"></h2>
+        </div>
+        <div class="chips-cards" id="media-list"></div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="skills_eyebrow"></span>
+          <h2 data-i18n="skills_title"></h2>
+        </div>
+        <div class="cards-2" id="skills-list"></div>
+      </div>
+    </section>
+
+
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="contact_eyebrow"></span>
+          <h2 data-i18n="contact_title"></h2>
+        </div>
+        <div class="contact-grid">
+          <form class="contact-form panel reveal" id="contactForm" novalidate>
+            <div class="form-row">
+              <label>
+                <span data-i18n="f_name"></span>
+                <input type="text" name="name" required data-i18n-ph="ph_name">
+              </label>
+              <label>
+                <span data-i18n="f_email"></span>
+                <input type="email" name="email" required data-i18n-ph="ph_email">
+              </label>
+            </div>
+            <label>
+              <span data-i18n="f_subject"></span>
+              <input type="text" name="subject" required data-i18n-ph="ph_subject">
+            </label>
+            <label>
+              <span data-i18n="f_message"></span>
+              <textarea name="message" rows="6" required data-i18n-ph="ph_message"></textarea>
+            </label>
+            <button type="submit" class="btn btn-gold btn-block" data-i18n="send"></button>
+            <p class="form-status" id="formStatus" role="status"></p>
+          </form>
+
+          <div class="contact-side reveal">
+            <div class="panel">
+              <h3 data-i18n="channels"></h3>
+              <ul class="channels">
+                <li>
+                  <span class="ch-label" data-i18n="ch_email"></span>
+                  <a href="mailto:abdulrhmanm221@gmail.com">abdulrhmanm221@gmail.com</a>
+                </li>
+                <li>
+                  <span class="ch-label" data-i18n="ch_phone"></span>
+                  <a href="tel:+201067144039">01067144039</a>
+                </li>
+                <li>
+                  <span class="ch-label" data-i18n="ch_whatsapp"></span>
+                  <a href="https://wa.me/201067144039" target="_blank" rel="noopener">+20 106 714 4039</a>
+                </li>
+                <li>
+                  <span class="ch-label" data-i18n="ch_facebook"></span>
+                  <a href="https://www.facebook.com/share/1Cw7k2kKeb/" target="_blank" rel="noopener">facebook.com/share/1Cw7k2kKeb</a>
+                </li>
+                <li>
+                  <span class="ch-label" data-i18n="ch_location"></span>
+                  <span data-i18n="ch_loc_val"></span>
+                </li>
+              </ul>
+            </div>
+            <div class="panel cv-box">
+              <span class="eyebrow light" data-i18n="cv_eyebrow"></span>
+              <h3 data-i18n="cv_title"></h3>
+              <p data-i18n="cv_text"></p>
+              <a href="assets/cv.pdf" download class="btn btn-dark btn-block" data-i18n="cv_btn"></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand">
+          <span class="brand-mark">AM</span>
+          <span class="brand-text"><strong data-i18n="brand_name"></strong></span>
+        </div>
+        <p class="footer-text" data-i18n="footer_text"></p>
+        <p class="motto" data-i18n="principle_upper"></p>
+      </div>
+      <div>
+        <h4 data-i18n="footer_nav"></h4>
+        <ul class="footer-links">
+          <li><a href="#home" data-i18n="nav_home"></a></li>
+          <li><a href="#about" data-i18n="nav_about"></a></li>
+          <li><a href="#education" data-i18n="nav_education"></a></li>
+          <li><a href="#leadership" data-i18n="nav_leadership"></a></li>
+          <li><a href="#projects" data-i18n="nav_projects"></a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="footer_more"></h4>
+        <ul class="footer-links">
+          <li><a href="#media" data-i18n="nav_media"></a></li>
+          <li><a href="#tech" data-i18n="nav_tech"></a></li>
+          <li><a href="#skills" data-i18n="nav_skills"></a></li>
+          <li><a href="#contact" data-i18n="nav_contact"></a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="footer_connect"></h4>
+        <ul class="footer-links">
+          <li><a href="mailto:abdulrhmanm221@gmail.com">Email</a></li>
+          <li><a href="https://wa.me/201067144039" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="https://www.facebook.com/share/1Cw7k2kKeb/" target="_blank" rel="noopener">Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; <span id="year"></span> <span data-i18n="brand_name"></span>. <span data-i18n="rights"></span></span>
+      <a href="#home" class="back-top" data-i18n="back_top"></a>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Back to top">&#8593;</button>
+
+  <!-- PROJECT MODAL -->
+  <div class="modal" id="projectModal" aria-hidden="true" role="dialog">
+    <div class="modal-box">
+      <button class="modal-close" data-close aria-label="Close">&times;</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <!-- LIGHTBOX -->
+  <div class="modal lightbox" id="lightbox" aria-hidden="true">
+    <div class="modal-box lb-box">
+      <button class="modal-close" data-close aria-label="Close">&times;</button>
+      <div class="lb-media" id="lbMedia"></div>
+      <p class="lb-caption" id="lbCaption"></p>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
